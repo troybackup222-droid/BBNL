@@ -13,9 +13,15 @@
             "percent": 100,
             "hz": 60
           },
-                                {
+          {
             "user": "Jyntrix",
             "link": "https://youtu.be/eTvEfcGW2ew",
+            "percent": 100,
+            "hz": 240
+          },
+                                {
+            "user": "🍿",
+            "link": "https://streamable.com/zl3kql",
             "percent": 100,
             "hz": 240
         }

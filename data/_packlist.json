@@ -2,10 +2,8 @@
     {
         "name": "RGB PACK",
         "levels": [
-            "Eruption Nerfed",
-            "Coaster of Doom",
-            "Neverender",
-            "Noel Electra",
-            "Comi Maid"
+            "SAMPLELEVEL2",
+            "SAMPLELEVEL14",
+            "SAMPLELEVEL19"
         ],
         "colour": "#1299f0"
